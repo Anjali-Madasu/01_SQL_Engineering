@@ -1,2 +1,17 @@
-# 01_SQL_Engineering
-SQL practice and real-world data engineering query solutions
+# SQL Engineering Practice
+
+This repository contains SQL problems and solutions focused on Data Engineering concepts.
+
+## Topics Covered
+- Basic Queries
+- Joins
+- Aggregations
+- Window Functions
+- Real Banking Scenarios
+
+## Goal
+To strengthen SQL skills required for Data Engineer roles.
+
+---
+
+👩‍💻 Author: Anjali Madasu
